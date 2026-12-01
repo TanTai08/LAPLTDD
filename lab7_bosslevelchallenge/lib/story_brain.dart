@@ -5,40 +5,40 @@ class StoryBrain {
 
   final List<Story> _storyData = [
     Story(
-      storyTitle: 'Bạn vừa dọn vào một căn nhà cũ. Trong phòng ngủ có một chiếc gương cổ. Chủ nhà nói: "Nếu không thích thì tháo ra, nhưng tôi nghĩ nó nên ở đó..."',
-      choice1: 'Giữ lại chiếc gương vì nó đẹp.',
-      choice2: 'Tháo gương xuống và cất đi.',
-    ),
-    Story(
-      storyTitle: 'Đêm đầu tiên, bạn thấy như có người nhìn từ gương. Nhưng bạn chỉ sống một mình...',
-      choice1: 'Lờ đi và đi ngủ.',
-      choice2: 'Lấy vải phủ kín gương lại.',
-    ),
-    Story(
-      storyTitle: 'Bạn tháo gương ra. Nhưng nửa đêm nó xuất hiện lại đúng vị trí cũ. Trong gương không phản chiếu gì cả...',
-      choice1: 'Chạm vào gương để kiểm tra.',
-      choice2: 'Chạy khỏi nhà ngay lập tức.',
-    ),
-    Story(
-      storyTitle: 'Bạn mơ thấy một người phụ nữ mặc đồ trắng, tóc dài, đứng trong gương thì thầm: "Trả lại cho tôi..."',
-      choice1: 'Hỏi bà ta là ai.',
-      choice2: 'Gào lên: "Tôi không lấy gì cả!"',
-    ),
-    Story(
-      storyTitle: 'Bạn giật mình tỉnh dậy và gọi chủ nhà. Ông ấy hỏi: "...Cô vẫn còn nhìn thấy mình trong gương à?"',
-      choice1: 'Gặng hỏi ông ta có ý gì.',
-      choice2: 'Im lặng và nhìn vào gương.',
-    ),
-    Story(
-      storyTitle: 'Bạn phát hiện ra mình không còn phản chiếu trong gương nữa. Bạn đã chết ba ngày trước, trong một vụ tai nạn giao thông khi chuyển nhà...',
-      choice1: 'Chơi lại.',
-      choice2: '',
-    ),
-    Story(
-      storyTitle: 'Bạn bỏ chạy khỏi nhà. Nhưng mỗi khi nhìn vào gương ở nơi khác... bạn vẫn không phản chiếu. Bạn mãi mãi bị mắc kẹt giữa hai thế giới.',
-      choice1: 'Chơi lại.',
-      choice2: '',
-    ),
+  storyTitle: 'Bạn thuê một căn phòng trọ giá rẻ. Chủ nhà đưa chìa khóa và dặn: "Có một điều, dù nghe thấy tiếng gõ cửa lúc 3 giờ sáng, tuyệt đối đừng mở cửa..."',
+  choice1: 'Đồng ý và nhận phòng.',
+  choice2: 'Hỏi tại sao không được mở cửa.',
+),
+Story(
+  storyTitle: 'Đúng 3 giờ sáng, bạn nghe thấy ba tiếng gõ cửa. Một giọng nói quen thuộc vang lên: "Mở cửa cho mẹ đi con..." Nhưng mẹ bạn đã mất từ lâu.',
+  choice1: 'Mở cửa để xem ai đang gọi.',
+  choice2: 'Nằm im và giả vờ ngủ.',
+),
+Story(
+  storyTitle: 'Bạn nhìn qua mắt thần. Bên ngoài không có ai, nhưng tiếng gõ cửa vẫn tiếp tục. Bỗng điện thoại rung lên. Một tin nhắn từ chính số điện thoại của bạn: "ĐỪNG MỞ CỬA. TÔI ĐANG Ở TRONG PHÒNG."',
+  choice1: 'Nhắn tin hỏi người đó là ai.',
+  choice2: 'Trốn vào nhà vệ sinh.',
+),
+Story(
+  storyTitle: 'Bạn mở điện thoại và nhận được một bức ảnh. Đó là hình bạn đang ngồi trên giường, được chụp từ phía sau lưng. Nhưng trong phòng chỉ có một mình bạn...',
+  choice1: 'Quay đầu lại thật nhanh.',
+  choice2: 'Nhắm mắt và chạy ra cửa.',
+),
+Story(
+  storyTitle: 'Bạn quay lại. Một người giống hệt bạn đang ngồi trên giường, mỉm cười và nói: "Cuối cùng cũng đến lượt tôi được ra ngoài rồi."',
+  choice1: 'Hỏi nó muốn gì.',
+  choice2: 'Lao ra khỏi phòng.',
+),
+Story(
+  storyTitle: 'Bạn bước đến gần và nhận ra người kia không có bóng. Nó đứng dậy, tiến lại gần rồi thì thầm: "Cảm ơn vì đã ở đây thay tôi..." Đèn vụt tắt. Sáng hôm sau, chủ nhà mở cửa và thấy bạn vẫn ngồi trên giường, nhưng đôi mắt đã hoàn toàn đen.',
+  choice1: 'Chơi lại.',
+  choice2: '',
+),
+Story(
+  storyTitle: 'Bạn chạy ra khỏi phòng thành công. Nhưng khi nhìn vào camera điện thoại, bạn thấy một người giống hệt mình vẫn đang đứng trong căn phòng số 13, nhìn theo và mỉm cười. Từ hôm đó, mỗi đêm lúc 3 giờ sáng, điện thoại bạn đều nhận được một tin nhắn: "Đến lượt bạn về nhà rồi..."',
+  choice1: 'Chơi lại.',
+  choice2: '',
+),
   ];
 
   String getStory() {

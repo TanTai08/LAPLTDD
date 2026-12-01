@@ -17,15 +17,20 @@ class _LoadingScreenState extends State<LoadingScreen> {
     getLocationData();
   }
 
-  void getLocationData() async {
-    var weatherData = await WeatherModel().getLocationWeather();
+  Future<void> getLocationData() async {
+  final weatherData = await WeatherModel()
+      .getLocationWeather()
+      .timeout(const Duration(seconds: 10), onTimeout: () => null);
 
-    Navigator.push(context, MaterialPageRoute(builder: (context) {
-      return LocationScreen(
-        locationWeather: weatherData,
-      );
-    }));
-  }
+  if (!mounted) return;
+
+  Navigator.pushReplacement(
+    context,
+    MaterialPageRoute(
+      builder: (_) => LocationScreen(locationWeather: weatherData),
+    ),
+  );
+}
 
   @override
   Widget build(BuildContext context) {

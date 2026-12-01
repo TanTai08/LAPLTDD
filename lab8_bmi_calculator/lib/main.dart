@@ -1,21 +1,30 @@
+
 import 'package:flutter/material.dart';
-import 'package:lab8_bmi_calculator/bmi_calc_screen.dart';
+import 'bmi_calc_screen.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const BmiApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class BmiApp extends StatelessWidget {
+  const BmiApp({super.key});
 
-
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-        home:BmiCalc(),
-        debugShowCheckedModeBanner: false
+    const seed = Color(0xFF087E8B);
 
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'BMI Calculator',
+      theme: ThemeData(
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: seed,
+        ),
+        scaffoldBackgroundColor: const Color(0xFFF2F5F5),
+        fontFamily: 'Roboto',
+      ),
+      home: const BmiCalc(),
     );
   }
 }

@@ -11,9 +11,9 @@ class BallPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.green[100],
+      backgroundColor: Colors.yellow[100],
       appBar: AppBar(
-        backgroundColor: Colors.green[600],
+        backgroundColor: Colors.yellow[600],
         title: Text('Magic 8 Ball'),
       ),
       body: Ball(),

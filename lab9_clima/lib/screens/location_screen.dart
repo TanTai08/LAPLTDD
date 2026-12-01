@@ -49,7 +49,7 @@ class _LocationScreenState extends State<LocationScreen> {
       body: Container(
         decoration: const BoxDecoration(
           image: DecorationImage(
-            image: AssetImage('images/location_background.jpg'),
+            image: AssetImage('images/location_background.png'),
             fit: BoxFit.cover,
             colorFilter: ColorFilter.mode(
                 Colors.white60, BlendMode.dstATop),

@@ -14,10 +14,10 @@ class MyApp extends StatelessWidget{
             children: <Widget>[
               CircleAvatar(
                 radius: 50.0,
-                backgroundImage: AssetImage('assets/hen.png'),
+                backgroundImage: AssetImage('assets/image.png'),
               ),
               Text(
-                'Bui Thi Phuong Hoa',
+                'Hoàng Tấn Tài',
                 style: TextStyle(
                     color: Colors.white,
                     fontSize: 23,
@@ -25,7 +25,7 @@ class MyApp extends StatelessWidget{
                 ),
               ),
               Text(
-                'Ex2: Mi card flutter exercise',
+                ' card flutter exercise',
                 style: TextStyle(color: Colors.grey.shade700,fontSize: 15),
               ),
               SizedBox(
@@ -42,7 +42,7 @@ class MyApp extends StatelessWidget{
                       Icons.phone,
                       color: Colors.blue,
                     ),
-                    title:Text('123 456 7324', style: TextStyle(fontSize: 15) ,)
+                    title:Text('0905873957', style: TextStyle(fontSize: 15) ,)
 
                 ),
               ),
@@ -53,7 +53,7 @@ class MyApp extends StatelessWidget{
                       Icons.email,
                       color: Colors.blue,
                     ),
-                    title:Text('hoa@gmail.com', style: TextStyle(fontSize: 15) ,)
+                    title:Text('tai@gmail.com', style: TextStyle(fontSize: 15) ,)
                 ),
               ),
               Card(
@@ -63,7 +63,7 @@ class MyApp extends StatelessWidget{
                       Icons.search,
                       color: Colors.blue,
                     ),
-                    title:Text('hoabui', style: TextStyle(fontSize: 15) ,)
+                    title:Text('TanTai', style: TextStyle(fontSize: 15) ,)
                 ),
               ),
 

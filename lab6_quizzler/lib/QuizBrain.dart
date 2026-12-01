@@ -3,9 +3,9 @@ class QuizBrain {
   int _questionNumber = 0;
 
   final List<Question> _questionBank = [
-    Question('AI can now generate full songs that top real music charts.', true),
-    Question('Quantum computers are already replacing all classical computers.', false),
-    Question('You can now have a full conversation with an AI that sees and hears you.', true),
+   Question('Flutter sử dụng ngôn ngữ Dart để viết ứng dụng.', true),
+  Question('Flutter chỉ có thể tạo ứng dụng cho Android.', false),
+  Question('Gọi setState() yêu cầu Flutter dựng lại giao diện của widget có trạng thái.', true),
   ];
 
   String getQuestionText() {

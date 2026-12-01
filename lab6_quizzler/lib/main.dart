@@ -40,7 +40,7 @@ class _QuizPageState extends State<QuizPage> {
 
     setState(() {
       if (userPickedAnswer == correctAnswer) {
-        scoreKeeper.add(const Icon(Icons.check, color: Colors.green));
+        scoreKeeper.add(const Icon(Icons.check, color: Colors.blue));
       } else {
         scoreKeeper.add(const Icon(Icons.close, color: Colors.red));
       }
@@ -81,7 +81,7 @@ class _QuizPageState extends State<QuizPage> {
           child: Padding(
             padding: const EdgeInsets.all(15.0),
             child: ElevatedButton(
-              style: ElevatedButton.styleFrom(backgroundColor: Colors.green),
+              style: ElevatedButton.styleFrom(backgroundColor: Colors.blue),
               onPressed: () => checkAnswer(true),
               child: const Text(
                 'True',
